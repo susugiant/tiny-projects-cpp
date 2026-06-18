@@ -1,0 +1,7 @@
+*.exe
+*.out
+*.o
+build/
+.vscode/
+.DS_Store
+Thumbs.db
