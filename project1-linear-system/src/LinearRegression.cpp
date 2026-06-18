@@ -234,7 +234,8 @@ double LinearRegression::Evaluate(const std::vector<DataPoint>& testSet)
     for (const auto& point : testSet)
     {
         double prediction = Predict(point);
-        double actual = point.PRP;
+        // PRP in the test set is normalized, so convert it back before computing RMSE.
+        double actual = DenormalizeValue(point.PRP, normParams.PRP_min, normParams.PRP_max);
         double error = actual - prediction;
         double squaredError = error * error;
 

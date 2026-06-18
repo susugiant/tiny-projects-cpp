@@ -1,7 +1,5 @@
+# 104240762 - Tran Gia Linh
 # Linear System Solver - Project 1
-
-// 104240762 - Tran Gia Linh
-
 ## Project Structure
 
 ```
@@ -104,11 +102,17 @@ make
 ./bin/linear_system_solver
 ```
 
-### Using g++ Directly
+### Using g++ Directly on Windows PowerShell
+```powershell
+mkdir bin
+g++ -Wall -Wextra -std=c++11 -I include src\Vector.cpp src\Matrix.cpp src\LinearSystem.cpp src\PosSymLinSystem.cpp src\LinearRegression.cpp main.cpp -o bin\linear_system_solver.exe
+.\bin\linear_system_solver.exe
+```
+
+### Using g++ Directly on Linux / Git Bash
 ```bash
-g++ -Wall -Wextra -std=c++11 -I. -o bin/linear_system_solver \
-    src/Vector.cpp src/Matrix.cpp src/LinearSystem.cpp \
-    src/PosSymLinSystem.cpp src/LinearRegression.cpp main.cpp -lm
+mkdir -p bin
+g++ -Wall -Wextra -std=c++11 -I include src/Vector.cpp src/Matrix.cpp src/LinearSystem.cpp src/PosSymLinSystem.cpp src/LinearRegression.cpp main.cpp -o bin/linear_system_solver
 ./bin/linear_system_solver
 ```
 
@@ -217,7 +221,7 @@ adviser,32/60,125,256,6000,256,16,128,198,199
 ### CPU Performance Regression
 - Training set: 167 samples (80%)
 - Test set: 42 samples (20%)
-- Achieved RMSE: ~245.8
+- Achieved RMSE: ~44.36
 - Model equation:
   ```
   PRP = x₁·MYCT + x₂·MMIN + x₃·MMAX + x₄·CACH + x₅·CHMIN + x₆·CHMAX

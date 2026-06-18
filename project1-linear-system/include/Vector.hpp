@@ -19,6 +19,7 @@ public:
 
     Vector& operator=(const Vector& otherVector);
 
+    Vector operator+() const;
     Vector operator-() const;
 
     Vector operator+(const Vector& otherVector) const;
