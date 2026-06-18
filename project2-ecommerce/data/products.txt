@@ -1,7 +1,7 @@
 1|Laptop Dell Inspiron|Electronics|15000000|9|10|3
 2|Portable Fan JisuLife|Accessories|370000|46|16|11
 3|Mouse Logitech M650|Accessories|750000|20|12|4
-4|Haru Matcha Powder|Lifestyle|250000|6|22|8
+4|Haru Matcha Powder|Lifestyle|250000|6|23|8
 5|Ergonomic Chair HyperWork|Furniture|2500000|12|5|1
 6|Study Desk|Furniture|1800000|14|5|2
 7|Water Bottle Lock&Lock|Lifestyle|250000|40|9|3

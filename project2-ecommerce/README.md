@@ -1,3 +1,4 @@
+# 104240384 - Nguyễn Hoàng Gia An
 # Project 2 - Smart E-Commerce System with Recommendation Engine
 
 This is a C++ console application using Object-Oriented Programming. It simulates a small e-commerce system where customers can browse products, manage a cart, checkout, and receive product recommendations. Administrators can manage products and view system statistics.
@@ -73,27 +74,22 @@ Interaction data format:
 customerId|productId|viewCount|purchaseCount
 ```
 
-## How to compile and run
+## Run Project 2
 
-From the `project2-ecommerce` folder:
-
-```bash
-g++ -std=c++17 src/*.cpp main.cpp -I include -o project2.exe
-./project2.exe
-```
-
-On Windows PowerShell, run:
+### Windows PowerShell
 
 ```powershell
-g++ -std=c++17 src/*.cpp main.cpp -I include -o project2.exe
-.\project2.exe
-```
-
-If `src/*.cpp` does not work on your Windows setup, use this command:
-
-```powershell
+cd project2-ecommerce
 g++ -std=c++17 src\Product.cpp src\Cart.cpp src\Order.cpp src\User.cpp src\ProductManager.cpp src\FileManager.cpp src\RecommendationEngine.cpp src\Statistics.cpp main.cpp -I include -o project2.exe
 .\project2.exe
+```
+
+### Git Bash / Linux / macOS
+
+```bash
+cd project2-ecommerce
+g++ -std=c++17 src/Product.cpp src/Cart.cpp src/Order.cpp src/User.cpp src/ProductManager.cpp src/FileManager.cpp src/RecommendationEngine.cpp src/Statistics.cpp main.cpp -I include -o project2
+./project2
 ```
 
 ## Suggested demo flow

@@ -1,59 +1,77 @@
 # Tiny Projects C++
 
+## Members
+
+1. 104240384 - Nguyễn Hoàng Gia An
+2. 104240763 - Trần Gia Linh
+
+## Description
+
 This repository contains two separate C++ projects:
 
-1. Project 1: Linear System
-2. Project 2: Smart E-Commerce System with Recommendation Engine
+1. **Project 1: Linear System**
+2. **Project 2: Smart E-Commerce System with Recommendation Engine**
 
 ## Project Structure
 
 ```text
 tiny-projects-cpp/
 ├── project1-linear-system/
+│   ├── data/
 │   ├── include/
 │   ├── src/
-│   ├── data/
 │   └── main.cpp
 │
 └── project2-ecommerce/
+    ├── data/
     ├── include/
     ├── src/
-    ├── data/
     └── main.cpp
 ```
 
 ## Run Project 1
 
-If there is only `main.cpp`:
+### Windows PowerShell
 
-```bash
+```powershell
 cd project1-linear-system
-g++ main.cpp -I include -o project1.exe
-./project1.exe
+mkdir bin
+g++ -Wall -Wextra -std=c++11 -I include src\Vector.cpp src\Matrix.cpp src\LinearSystem.cpp src\PosSymLinSystem.cpp src\LinearRegression.cpp main.cpp -o bin\linear_system_solver.exe
+.\bin\linear_system_solver.exe
 ```
 
-After adding `.cpp` files inside `src/`:
+If `bin` already exists, ignore the warning and continue.
+
+### Git Bash / Linux / macOS
 
 ```bash
 cd project1-linear-system
-g++ src/*.cpp main.cpp -I include -o project1.exe
-./project1.exe
+mkdir -p bin
+g++ -Wall -Wextra -std=c++11 -I include src/Vector.cpp src/Matrix.cpp src/LinearSystem.cpp src/PosSymLinSystem.cpp src/LinearRegression.cpp main.cpp -o bin/linear_system_solver
+./bin/linear_system_solver
 ```
 
 ## Run Project 2
 
-If there is only `main.cpp`:
+### Windows PowerShell
+
+```powershell
+cd project2-ecommerce
+g++ -std=c++17 src\Product.cpp src\Cart.cpp src\Order.cpp src\User.cpp src\ProductManager.cpp src\FileManager.cpp src\RecommendationEngine.cpp src\Statistics.cpp main.cpp -I include -o project2.exe
+.\project2.exe
+```
+
+### Git Bash / Linux / macOS
 
 ```bash
 cd project2-ecommerce
-g++ main.cpp -I include -o project2.exe
-./project2.exe
+g++ -std=c++17 src/Product.cpp src/Cart.cpp src/Order.cpp src/User.cpp src/ProductManager.cpp src/FileManager.cpp src/RecommendationEngine.cpp src/Statistics.cpp main.cpp -I include -o project2
+./project2
 ```
 
-After adding `.cpp` files inside `src/`:
+## Notes
 
-```bash
-cd project2-ecommerce
-g++ src/*.cpp main.cpp -I include -o project2.exe
-./project2.exe
-```
+* Project 1 and Project 2 are independent programs.
+* Each project has its own `main.cpp`.
+* Data files are stored inside each project's `data/` folder.
+* Compiled `.exe` files do not need to be submitted.
